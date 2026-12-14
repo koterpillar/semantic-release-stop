@@ -16,7 +16,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "prepublishOnly": "yarn build",
+    "prepublishOnly": "pnpm run build",
     "test": "vitest run",
     "test:watch": "vitest"
   },
@@ -32,5 +32,5 @@
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
-  "packageManager": "yarn@4.19.0"
+  "packageManager": "pnpm@12.26.0"
 }
