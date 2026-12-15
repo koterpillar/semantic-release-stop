@@ -186,16 +186,16 @@ importers:
   .:
     devDependencies:
       '@semantic-release/commit-analyzer':
-        specifier: ^14.0.0-beta.6
+        specifier: ^14.0.0
         version: 14.0.0(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/github':
         specifier: ^12.0.11
         version: 12.0.11(semantic-release@26.0.2(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/npm':
-        specifier: ^14.0.0-beta.4
+        specifier: ^14.0.0
         version: 14.0.0(@semantic-release/core@1.0.0(supports-color@7.2.0))
       '@semantic-release/release-notes-generator':
-        specifier: ^15.0.0-beta.5
+        specifier: ^15.0.0
         version: 15.0.1(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@tsconfig/node26':
         specifier: ^26.0.2
